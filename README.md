@@ -3,7 +3,7 @@
 Turns the default booster on your Quest into a body pillow with a picture you pick.
 Only you see it. It changes how the booster looks, nothing about movement or throwing.
 
-**[Download EchoBodyPillow.exe](https://github.com/kingX21f/echo-body-pillow/releases/latest/download/EchoBodyPillow.exe)**
+**[Download EchoBodyPillow.exe](https://github.com/kingX21f/echo-body-pillow/releases/latest/download)**
 
 ## How to use it
 
