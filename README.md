@@ -1,7 +1,7 @@
 # Echo VR Body Pillow (Quest) (Chiv made me to make this trust me)
 
 Turns the default booster on your Quest into a body pillow with a picture you pick.
-Only you see it. It changes how the booster looks, nothing about movement or throwing.
+Only you see it. it doesnt adds new collision it uses the default back booster collision.
 
 ## How to use it
 
