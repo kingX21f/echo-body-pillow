@@ -1,4 +1,4 @@
-# Echo VR Body Pillow (Quest)
+# Echo VR Body Pillow (Quest) (Chiv made me to make this trust me)
 
 Turns the default booster on your Quest into a body pillow with a picture you pick.
 Only you see it. It changes how the booster looks, nothing about movement or throwing.
@@ -19,3 +19,5 @@ Have the [Echo VR Christmas Lobby](https://github.com/kingX21f/festive-packs) ap
 the Christmas app keeps the pillow on, and this app keeps the Christmas lobby on.
 
 Windows may warn about an unknown app the first time: click **More info**, then **Run anyway**.
+
+have fun
