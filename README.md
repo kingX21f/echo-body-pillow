@@ -9,7 +9,7 @@ Only you see it. It doesn't add new collision or give anyone an unfair advantage
 
 **You need:** Echo VR for PC on Windows 10 or 11. Playing through the Meta app, **Virtual Desktop**, Air Link or a Link cable all work.
 
-1. **Download** [EchoBodyPillow.exe](https://github.com/kingX21f/echo-body-pillow/releases/latest/download/EchoBodyPillow.exe).
+1. **Download** [EchoBodyPillow.exe](https://github.com/kingX21f/echo-body-pillow/releases/latest).
 2. **Close Echo VR** if it's running.
 3. **Run the exe.**
    If Windows says *"Windows protected your PC"*, click **More info**, then **Run anyway**.
