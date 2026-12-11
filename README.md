@@ -7,15 +7,15 @@ Open EchoBodyPillow.exe and click Choose picture (PNG, JPG or GIF). Tall picture
 
 Quest (the Quest page)
 
-    Turn on developer mode on your Quest and plug it into your PC with a USB cable.
-    If the app asks, click Get USB tools, then put the headset on and allow USB debugging.
-    Click Put on Quest. Start Echo VR, wear the default booster and look at yourself.
+1. Turn on developer mode on your Quest and plug it into your PC with a USB cable.
+2. If the app asks, click Get USB tools, then put the headset on and allow USB debugging.
+3. Click Put on Quest. Start Echo VR, wear the default booster and look at yourself.
 
 PC
 
-    make sure Echo VR is close.
-    go to the PC tab and click choose image.
-    click put on PC and your done To remove the pillow open the app again and click Take it off puts everything back to normal.
+1. make sure Echo VR is close.
+2. go to the PC tab and click choose image.
+3. click put on PC and your done To remove the pillow open the app again and click Take it off puts everything back to normal.
 
 To take it off, open the app, go to the Quest or PC page and click Take it off. If Echo VR gets updated and the pillow is gone, open the app and put it on again.
 
